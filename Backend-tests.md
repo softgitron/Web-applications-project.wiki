@@ -13,6 +13,8 @@ Backend has at the moment 20 unit tests that may be run using scripts in [/dev_s
 6. Run command `./test_backend`
 7. Unit tests should be now completed
 
+More information from *dev_scripts* directory may be found from [Development scripts](https://github.com/softgitron/Web-applications-project/wiki/Development-scripts) page
+
 ## Editing unit tests
 Unit tests can be find from [/backend/test](https://github.com/softgitron/Web-applications-project/tree/master/backend/test) folder. There are four unit test files: *tests.js*, *userTests.js*, *postTests.js* and *searchTests.js*. *tests.js* contains some preliminary preparations for all tests and has order witch tests should be run. Other files have unit tests related to their own routers and controllers. Unit tests have been written with [Mocha test framework](https://mochajs.org/index.html) and [Chai assertion library](https://www.chaijs.com/). Familiarize your self with those libraries before editing tests.
 
